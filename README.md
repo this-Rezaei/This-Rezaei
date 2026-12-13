@@ -44,23 +44,20 @@ Quality     ESLint · Prettier · Vitest · Playwright
 
 <div align="center">
 
-<img
-  src="https://github-readme-stats.vercel.app/api?username=this-Rezaei&show_icons=true&hide_title=true&count_private=true&include_all_commits=true&theme=transparent&hide_border=true&icon_color=0A66C2&text_color=57606a&title_color=24292f"
-  alt="GitHub stats"
-  height="165"
-/>
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=this-Rezaei&layout=compact&theme=transparent&hide_border=true&langs_count=6&text_color=57606a&title_color=24292f"
-  alt="Top languages"
-  height="165"
-/>
-
-<br />
-
-<img
-  src="https://github-readme-streak-stats.herokuapp.com/?user=this-Rezaei&theme=transparent&hide_border=true&ring=0A66C2&fire=0A66C2&currStreakLabel=24292f"
-  alt="GitHub streak"
-/>
+<a href="https://github.com/this-Rezaei">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=this-Rezaei&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true"
+    alt="GitHub stats"
+    height="165"
+  />
+</a>
+<a href="https://github.com/this-Rezaei">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=this-Rezaei&layout=compact&langs_count=6&theme=github_dark&hide_border=true"
+    alt="Top languages"
+    height="165"
+  />
+</a>
 
 </div>
 
