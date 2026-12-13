@@ -21,25 +21,6 @@ I focus on **front-end architecture**, component systems, and shipping polished
 interfaces for real products. Day to day that means TypeScript, React, and
 careful UI craft — performance, RTL, and design-system consistency included.
 
-### Stack
-
-```text
-Languages   TypeScript · JavaScript · HTML · CSS
-UI          React · Next.js · Tailwind CSS · Radix UI
-Tooling     Vite · Storybook · pnpm · Turbo
-Quality     ESLint · Prettier · Vitest · Playwright
-```
-
-### Selected public work
-
-| Project | Focus |
-| --- | --- |
-| [Design-System](https://github.com/this-Rezaei/Design-System) | Shared UI foundations & tokens |
-| [StoryBook_temp](https://github.com/this-Rezaei/StoryBook_temp) | Component documentation with Storybook |
-| [FilmoApp_Next.js](https://github.com/this-Rezaei/FilmoApp_Next.js) | Next.js product UI |
-| [React-Cryptocurrency](https://github.com/this-Rezaei/React-Cryptocurrency) | React app with live market data |
-| [PWA](https://github.com/this-Rezaei/PWA) | Progressive Web App patterns |
-
 ### Activity
 
 <div align="center">
@@ -60,13 +41,6 @@ Quality     ESLint · Prettier · Vitest · Playwright
 </a>
 
 </div>
-
-### Currently interested in
-
-- Scalable design systems and component APIs
-- Performance budgets for large React apps
-- Clean monorepo workflows (pnpm / Turbo)
-- Accessible, RTL-ready product interfaces
 
 ---
 
